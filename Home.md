@@ -13,15 +13,11 @@ A diferencia de las plataformas existentes que carecen de una interfaz amigable 
 
 # Tecnologías
 
-## Dominio
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width=40/>](https://kotlinlang.org/)
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width=40/>](https://spring.io/projects/spring-boot/)
 
-## Persistencia
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width=50/>](https://www.mysql.com/)
-[<img src="https://3.bp.blogspot.com/-nAzos7rPamc/W9mPuMQBdSI/AAAAAAAAOCw/wewdun03hyIwQd0MFWcFDPHm4wh8ROmtQCLcBGAs/s72-c/hibernate.png" width=50/>](https://hibernate.org/)
-
-## Interfaz de usuario
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width=40/>](https://vuejs.org/)
           
+| Domain | Persistence | UI |
+|----------|----------|----------|
+| [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width=40/>](https://kotlinlang.org/)    | [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width=50/>](https://www.mysql.com/)   | [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width=40/>](https://vuejs.org/)   |
+| [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width=40/>](https://spring.io/projects/spring-boot/)    | [<img src="https://3.bp.blogspot.com/-nAzos7rPamc/W9mPuMQBdSI/AAAAAAAAOCw/wewdun03hyIwQd0MFWcFDPHm4wh8ROmtQCLcBGAs/s72-c/hibernate.png" width=50/>](https://hibernate.org/)   |    |
+
           
