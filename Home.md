@@ -1,15 +1,15 @@
-# Proyecto
 
-UNQueam (insertar logo)
+<p align="center">
+<img src="https://github.com/UNQueam/unqueam-documentation/assets/71046657/fbab46ed-953b-4653-9ab5-af226aeeda59" width=500/>
+</p>
 
 # Descripción
 
-_**UNQueam**_ es una innovadora plataforma diseñada para satisfacer las necesidades de los estudiantes de la Universidad Nacional de Quilmes, ofreciendo un espacio único para compartir y disfrutar de los videojuegos desarrollados durante el curso de Introducción al Desarrollo de Videojuegos. El objetivo fundamental de UNQueam es brindar a cada estudiante la oportunidad de conectar de manera orgánica con potenciales usuarios, al tiempo que permite a estos últimos disfrutar de una experiencia fluida y envolvente al navegar en la plataforma.
+**Unqueam** es una innovadora plataforma diseñada especialmente para los estudiantes de la Universidad Nacional de Quilmes (UNQ) que están cursando la materia "Introducción al Desarrollo de Videojuegos". Esta plataforma brinda a los estudiantes la oportunidad de mostrar sus talentos y habilidades en el desarrollo de videojuegos al permitirles subir y compartir los juegos que crean durante el transcurso de la asignatura.
 
-En su primera etapa, UNQueam incorpora módulos esenciales que facilitan la carga y visualización de los videojuegos desarrollados por los estudiantes, acompañados de detalles explicativos y catálogos interactivos. En el futuro, la plataforma se expandirá para integrar funciones avanzadas como perfiles de usuarios, sistemas de calificación y comentarios, lo que fomentará una interacción más enriquecedora y colaborativa. 
+Además, brinda a los profesores un espacio donde englobar todos los videojuegos realizados en la materia permitiendoles así tener un lugar donde se puedan probar todos los videojuegos realizados sin necesidad de visitar otras páginas.
 
-A diferencia de las plataformas existentes que carecen de una interfaz amigable y eficiente, UNQueam se destaca al ofrecer una navegación intuitiva y atractiva que garantiza una experiencia de usuario placentera. También supera las limitaciones de las páginas de estilo 'wiki' que carecen de funcionalidad y soporte moderno. Con UNQueam, los estudiantes y usuarios pueden acceder a los videojuegos de manera directa y fluida, brindando un valor añadido tanto en términos de presentación como de disfrute. En conjunto, UNQueam emerge como la respuesta definitiva para la comunidad universitaria de desarrollo de videojuegos, impulsando la colaboración, la visibilidad y la calidad de las creaciones estudiantiles.
-
+A diferencia de las plataformas existentes que carecen de una interfaz amigable y eficiente, UNQueam se destaca al ofrecer una navegación intuitiva y atractiva que garantiza una experiencia de usuario placentera. También supera las limitaciones de las páginas de estilo 'wiki' que carecen de funcionalidad y soporte moderno. Con UNQueam, los estudiantes y usuarios pueden acceder a los videojuegos de manera directa y fluida, brindando un valor añadido tanto en términos de presentación como de disfrute. 
 
 # Tecnologías
 
