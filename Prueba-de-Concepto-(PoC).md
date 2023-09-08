@@ -4,4 +4,4 @@
 
 # Diagrama de Arquitectura
 
-![arquitectura drawio](https://github.com/UNQueam/unqueam-documentation/assets/71046657/ca8ef916-f7e4-4d75-8cf9-f87af6e718bd)
+![arquitectura drawio (2)](https://github.com/UNQueam/unqueam-documentation/assets/71046657/cb4f80de-555d-45d5-91c7-37d130da205e)
