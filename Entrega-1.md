@@ -23,7 +23,7 @@
 
 ## Gestionar solicitudes de usuario para convertirse en desarrolladores (Administrador)
 
-1. Una vez autenticado, el usuario administrador navega a una sección designada para la gestión de solicitudes de desarrollo.
+1. Una vez autenticado, el usuario administrador navega a una sección designada para la gestión de solicitudes de desarrolladores.
 2. El sistema presenta al administrador todas las solicitudes y sus respectivos estados.
 3. El usuario administrador selecciona una solicitud específica de la lista y puede tomar una de dos decisiones:
     - Si el administrador decide aprobar la solicitud:
