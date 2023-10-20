@@ -16,24 +16,24 @@
 2. En la interfaz principal, el usuario selecciona la opción "Mis videojuegos" o una opción similar para acceder a la gestión de sus videojuegos.
 3. El sistema muestra una lista de los videojuegos creados por el usuario desarrollador.
 
-### Crear
+#### Crear
 
 1. El usuario selecciona la opción "Crear nuevo videojuego".
 2. El sistema presenta un formulario para que el usuario ingrese información sobre el nuevo videojuego, como nombre, descripción, género, fecha de 3. lanzamiento, imágenes, y otros detalles relevantes.
 4. El usuario completa el formulario y envía la información.
 5. El sistema registra el nuevo videojuego en la base de datos y lo asocia al usuario desarrollador.
 
-### Leer
+#### Leer
 
 1. El usuario puede seleccionar un videojuego existente de la lista para ver sus detalles, métricas y estadísticas.
 
-### Actualizar
+#### Actualizar
 
 1. Para editar un videojuego existente, el usuario selecciona la opción de "Editar" junto al videojuego deseado.
 2. El sistema permite al usuario modificar la información del videojuego, como su nombre, descripción, género, fecha de lanzamiento, imágenes, y otros detalles.
 3. El usuario guarda los cambios realizados.
 
-### Borrar
+#### Borrar
 
 1. Para eliminar un videojuego existente, el usuario selecciona la opción de "Eliminar" junto al videojuego deseado.
 2. El sistema solicita confirmación por parte del usuario.
@@ -46,13 +46,13 @@
 3. El sistema presenta una lista de los videojuegos publicados por el usuario desarrollador, cada uno en forma de tarjeta.
 4. Para ocultar o exponer un juego, el usuario desarrollador selecciona una de las tarjetas de videojuego en la lista.
 
-### Ocultar
+#### Ocultar
 
 1. El usuario selecciona la opción "Ocultar" en la tarjeta del juego que desea ocultar.
 2. El sistema confirma la acción con un mensaje de confirmación.
 3. Si el usuario confirma, el juego se oculta y deja de ser visible para otros usuarios en la plataforma.
 
-### Exponer
+#### Exponer
 
 1. Para exponer un juego previamente oculto, el usuario selecciona la opción "Exponer" en la tarjeta del juego que desea volver a hacer visible.
 2. El sistema confirma la acción con un mensaje de confirmación.
@@ -66,18 +66,18 @@
 4. El usuario completa el formulario con su comentario y valoración y lo envía.
 5. El sistema registra el comentario y la valoración en la base de datos y los asocia al videojuego y al usuario.
 
-### Leer
+#### Leer
 
 1. En la página de detalles del videojuego, el sistema muestra los comentarios y valoraciones existentes de otros usuarios.
 2. El usuario puede ver los comentarios y valoraciones de otros usuarios, incluyendo el suyo propio.
 
-### Actualizar
+#### Actualizar
 
 1. Si el usuario desea editar su comentario y valoración, puede hacerlo haciendo clic en una opción de "Editar" junto a su propio comentario en la página de detalles del videojuego.
 2. El sistema permite al usuario modificar su comentario y/o valoración.
 3. El usuario guarda los cambios realizados.
 
-### Borrar
+#### Borrar
 
 1. Si el usuario decide eliminar su comentario y valoración, puede hacerlo haciendo clic en una opción de "Eliminar" junto a su propio comentario en la página de detalles del videojuego.
 2. El sistema solicita confirmación por parte del usuario.
@@ -90,12 +90,12 @@
 3. El modal de confirmación muestra un mensaje de confirmación solicitando al administrador que confirme la eliminación del comentario.
 4. El administrador confirma la eliminación del comentario.
 
-### Cancelar Eliminación
+#### Cancelar Eliminación
 
 1. Si el administrador decide no eliminar el comentario, puede seleccionar la opción de "Cancelar" en el modal de confirmación.
 2. El sistema cierra el modal de confirmación y el comentario no se elimina.
 
-### Confirmar Eliminación
+#### Confirmar Eliminación
 
 1. Si el administrador confirma la eliminación, el sistema procede a eliminar el comentario de la base de datos y de la lista de comentarios del videojuego.
 
@@ -144,14 +144,14 @@
 
 ## Gestion de credenciales (Todos)
 
-### Iniciar sesión
+#### Iniciar sesión
 
 1. La persona completa un formulario donde ingresa el usuario y la contraseña.
 2. El sistema valida la información proporcionada por la persona.
 3. Si la información es válida, la persona ve la vista de inicio de la aplicación.
 4. Si la información no es válida, se muestra un mensaje de error y se le pide a la persona que valide si los datos ingresados son correctos.
 
-### Salir de la cuenta
+#### Salir de la cuenta
 
 1. La persona toca donde administra su perfil y selecciona salir de su cuenta.
 2. El sistema quita las credenciales de la persona, le informa que pudo salir exitosamente y permite volver a iniciar sesión.
