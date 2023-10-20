@@ -5,10 +5,8 @@
 
 ## Listar publicaciones propias (Desarrollador)
 
-1. El desarrollador de juegos inicia sesión en el sistema.
-2. En la interfaz principal, el desarrollador hace clic en el botón "Mis juegos".
-3. El sistema muestra una lista de todos los juegos creados por el desarrollador, junto con información relevante, como métricas y estadísticas.
-4. El desarrollador puede seleccionar un juego específico para ver más detalles y realizar acciones de administración.
+1. El usuario autenticado como desarrollador selecciona la opción 'Mis juegos' luego de presionar sobre su nombre de usuario.
+2. El sistema filtra los videojuegos desarrollados por el mismo y se los muestra junto con métricas como comentarios y valoraciones.
 
 ## CRUD Videojuegos (Desarrollador)
 
