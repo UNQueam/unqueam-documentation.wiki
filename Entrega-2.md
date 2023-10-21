@@ -1,5 +1,5 @@
 # Casos de uso
-![casos de uso drawio (6)](https://github.com/UNQueam/unqueam-documentation/assets/71046657/e6cbae4e-1b73-40fc-b3c1-7e72eeeada05)
+![casos de uso drawio (6)](https://github.com/UNQueam/unqueam-documentation/assets/71046657/b6ca9cd1-1ac2-4eb5-a35c-af46fae3c487)
 
 # Nuevos
 
