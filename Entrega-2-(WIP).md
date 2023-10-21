@@ -37,22 +37,20 @@
 #### Ocultar
 
 1. El usuario selecciona la opción "Ocultar" en la tarjeta del juego que desea ocultar.
-2. El sistema confirma la acción con un mensaje de confirmación.
-3. Si el usuario confirma, el juego se oculta y deja de ser visible para otros usuarios en la plataforma.
+2. El sistema confirma la acción con un mensaje de confirmación, el juego se oculta y deja de ser visible para otros usuarios en la plataforma.
 
 #### Exponer
 
 1. Para exponer un juego previamente oculto, el usuario selecciona la opción "Exponer" en la tarjeta del juego que desea volver a hacer visible.
-2. El sistema confirma la acción con un mensaje de confirmación.
-3. Si el usuario confirma, el juego se expone nuevamente y vuelve a estar visible para otros usuarios en la plataforma.
+2. El sistema confirma la acción con un mensaje de confirmación el juego se expone nuevamente y vuelve a estar visible para otros usuarios en la plataforma. 
 
 ## ABM de Comentarios y Valoraciones (TODOS)
 
 1. El usuario se encuentra en la página de detalles de un videojuego y desea agregar un comentario y valoración.
-2. El usuario hace clic en el botón "Comentar" o una opción similar.
+2. El usuario hace click en "Comentar".
 3. El sistema despliega un formulario que permite al usuario ingresar un comentario y seleccionar una valoración en una escala del 1 al 5.
 4. El usuario completa el formulario con su comentario y valoración y lo envía.
-5. El sistema registra el comentario y la valoración en la base de datos y los asocia al videojuego y al usuario.
+5. El sistema valida la información ingresada por el usuario, si es correcta el sistema registra el comentario y la valoración en la base de datos y los asocia al videojuego y al usuario. Si no es correcta le indica al usuario que es lo que debe cambiar.
 
 #### Leer
 
@@ -62,21 +60,22 @@
 #### Actualizar
 
 1. Si el usuario desea editar su comentario y valoración, puede hacerlo haciendo clic en una opción de "Editar" junto a su propio comentario en la página de detalles del videojuego.
-2. El sistema permite al usuario modificar su comentario y/o valoración.
-3. El usuario guarda los cambios realizados.
+2. El sistema permite al usuario modificar su comentario y/o valoración mediante un formulario parecido al de la creacion.
+3. El usuario ingresa los nuevos datos.
+4. El sistema valida la información ingresada por el usuario, si es correcta modifica el comentario satisfactoriamente, en caso contrario le indica al usuario que es lo que debe modificar.
 
 #### Borrar
 
 1. Si el usuario decide eliminar su comentario y valoración, puede hacerlo haciendo clic en una opción de "Eliminar" junto a su propio comentario en la página de detalles del videojuego.
 2. El sistema solicita confirmación por parte del usuario.
-3. Si el usuario confirma, el sistema elimina el comentario y la valoración de la base de datos.
+3. Si el usuario confirma, el sistema elimina el comentario y la valoración de la base de datos, caso contrario no sucede nada.
 
 ## Eliminar comentarios de usuarios (Administrador)
 
 1. El administrador selecciona un comentario específico que desea eliminar.
-2. El sistema muestra una opción para eliminar el comentario y, al seleccionarla, se abre un modal de confirmación.
+2. El sistema muestra un modal de confirmación.
 3. El modal de confirmación muestra un mensaje de confirmación solicitando al administrador que confirme la eliminación del comentario.
-4. El administrador confirma la eliminación del comentario.
+4. El administrador tiene dos opciones.
 
 #### Cancelar Eliminación
 
