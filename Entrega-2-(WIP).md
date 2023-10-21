@@ -1,5 +1,5 @@
 # Casos de uso
-![casos de uso drawio (4)](https://github.com/UNQueam/unqueam-documentation/assets/71046657/22ab5e4d-39b1-4b71-b4fd-38265b48ef0c)
+![casos de uso drawio (5)](https://github.com/UNQueam/unqueam-documentation/assets/71046657/0e0e56fd-e969-467b-a9a2-59ea608c9ca6)
 
 # Nuevos
 
@@ -8,41 +8,31 @@
 1. El usuario autenticado como desarrollador selecciona la opción 'Mis juegos' luego de presionar sobre su nombre de usuario.
 2. El sistema filtra los videojuegos desarrollados por el mismo y se los muestra junto con métricas como comentarios y valoraciones.
 
-## CRUD Videojuegos (Desarrollador)
+## Gestión de Videojuegos (Desarrollador)
 
 1. El usuario desarrollador inicia sesión en el sistema.
-2. En la interfaz principal, el usuario selecciona la opción "Mis videojuegos" o una opción similar para acceder a la gestión de sus videojuegos.
+2. En la interfaz principal, el usuario selecciona la opción "Mis juegos".
 3. El sistema muestra una lista de los videojuegos creados por el usuario desarrollador.
 
 #### Crear
 
-1. El usuario selecciona la opción "Crear nuevo videojuego".
-2. El sistema presenta un formulario para que el usuario ingrese información sobre el nuevo videojuego, como nombre, descripción, género, fecha de 3. lanzamiento, imágenes, y otros detalles relevantes.
-4. El usuario completa el formulario y envía la información.
-5. El sistema registra el nuevo videojuego en la base de datos y lo asocia al usuario desarrollador.
-
-#### Leer
-
-1. El usuario puede seleccionar un videojuego existente de la lista para ver sus detalles, métricas y estadísticas.
+1. El usuario selecciona la opción "Publicar".
+2. El sistema presenta un formulario para que el usuario ingrese información sobre el nuevo videojuego, como nombre, descripción, género, fecha de lanzamiento, imágenes, y otros detalles relevantes.
+3. El usuario completa el formulario y envía la información.
+4. El sistema valida la información ingresada por el usuario, y en caso de ser incorrecta le indica que es lo que tiene que cambiar. En caso de ser correcta, registra el nuevo videojuego en la base de datos y lo asocia al usuario desarrollador.
 
 #### Actualizar
 
 1. Para editar un videojuego existente, el usuario selecciona la opción de "Editar" junto al videojuego deseado.
 2. El sistema permite al usuario modificar la información del videojuego, como su nombre, descripción, género, fecha de lanzamiento, imágenes, y otros detalles.
 3. El usuario guarda los cambios realizados.
-
-#### Borrar
-
-1. Para eliminar un videojuego existente, el usuario selecciona la opción de "Eliminar" junto al videojuego deseado.
-2. El sistema solicita confirmación por parte del usuario.
-3. Si el usuario confirma, el sistema elimina el videojuego de la base de datos y lo retira de la lista de videojuegos del usuario desarrollador.
+4. El sistema valida la información ingresada por el usuario, y en caso de ser incorrecta le indica que es lo que tiene que cambiar. En caso de ser correcta, actualiza el videojuego en la base de datos.
 
 ## Ocultar y exponer juegos publicados (Desarrollador)
 
 1. El usuario desarrollador inicia sesión en el sistema.
-2. En la interfaz principal, el usuario accede a la vista "Mis juegos" o una opción similar que muestra la lista de los juegos que ha creado y publicado en la plataforma.
-3. El sistema presenta una lista de los videojuegos publicados por el usuario desarrollador, cada uno en forma de tarjeta.
-4. Para ocultar o exponer un juego, el usuario desarrollador selecciona una de las tarjetas de videojuego en la lista.
+2. En la interfaz principal, el usuario accede a la vista "Mis juegos".
+3. El sistema presenta una lista de los videojuegos publicados por el usuario desarrollador.
 
 #### Ocultar
 
@@ -56,7 +46,7 @@
 2. El sistema confirma la acción con un mensaje de confirmación.
 3. Si el usuario confirma, el juego se expone nuevamente y vuelve a estar visible para otros usuarios en la plataforma.
 
-## CRUD de Comentarios y Valoraciones (TODOS)
+## ABM de Comentarios y Valoraciones (TODOS)
 
 1. El usuario se encuentra en la página de detalles de un videojuego y desea agregar un comentario y valoración.
 2. El usuario hace clic en el botón "Comentar" o una opción similar.
@@ -100,16 +90,32 @@
 ***
 
 
-# Sin cambios
+# Modificados
 
 ## Buscar y jugar videojuegos (Todos)
 
 1. El usuario filtra por nombre el videojuego que quiere jugar.
-2. El sistema busca los juegos que se corresponden con el texto ingresado y los retorna.
+2. El sistema busca los juegos que se corresponden con el texto ingresado y _que no estén archivados_, y los retorna.
 3. El usuario selecciona el juego que quiere.
 4. El sistema busca el juego y le presenta su página de detalles, incrementando la cantidad de visitas del juego en 1.
 5. El usuario puede ver los detalles del videojuego y comenzar a jugar.
 6. El sistema permite al usuario visualizarlo.
+
+## Solicitar Convertirse en Desarrollador (Usuario)
+
+1. Una vez autenticado, el usuario toca donde administra su perfil.
+2. El sistema le muestra diversas opciones, entre ellas la opción para solicitar convertirse en desarrollador.
+3. El usuario selecciona la opción para convertirse en desarrollador.
+4. El sistema presenta un campo para ingresar el motivo para realizar la solicitud.
+5. El usuario completa el campo y envía la solicitud.
+6. El sistema recibe la solicitud y verifica si el usuario ya tiene una solicitud en curso.
+7. Si el usuario ya tiene una solicitud en curso, el sistema presenta al usuario un mensaje describiendo lo sucedido.
+8. Si el usuario no tiene una solicitud en curso, el sistema registra una nueva solicitud para convertirse en desarrollador y presenta al usuario un mensaje de que su acción fue exitosa. _A su vez, notifica a los administradores a través de correo mencionándoles sobre la nueva solicitud. _
+
+***
+
+
+# Sin cambios
 
 ## Ver solicitudes de usuarios para convertirse en desarrolladores (Administrador)
 
@@ -153,16 +159,3 @@
 
 1. La persona toca donde administra su perfil y selecciona salir de su cuenta.
 2. El sistema quita las credenciales de la persona, le informa que pudo salir exitosamente y permite volver a iniciar sesión.
-
-## Solicitar Convertirse en Desarrollador (Usuario)
-
-1. Una vez autenticado, el usuario toca donde administra su perfil.
-2. El sistema le muestra diversas opciones, entre ellas la opción para solicitar convertirse en desarrollador.
-3. El usuario selecciona la opción para convertirse en desarrollador.
-4. El sistema presenta un campo para ingresar el motivo para realizar la solicitud.
-5. El usuario completa el campo y envía la solicitud.
-6. El sistema recibe la solicitud y verifica si el usuario ya tiene una solicitud en curso.
-7. Si el usuario ya tiene una solicitud en curso, el sistema presenta al usuario un mensaje describiendo lo sucedido.
-8. Si el usuario no tiene una solicitud en curso, el sistema registra una nueva solicitud para convertirse en desarrollador y presenta al usuario un mensaje de que su acción fue exitosa.
-
-
