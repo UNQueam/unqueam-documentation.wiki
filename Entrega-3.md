@@ -1,7 +1,14 @@
 # Casos de uso
-![casos de uso drawio (6)](https://github.com/UNQueam/unqueam-documentation/assets/71046657/b6ca9cd1-1ac2-4eb5-a35c-af46fae3c487)
+Grafico ...
 
 # Nuevos
+
+
+
+***
+
+
+# Sin cambios
 
 ## Listar publicaciones propias (Desarrollador)
 
@@ -86,11 +93,6 @@
 
 1. Si el administrador confirma la eliminación, el sistema procede a eliminar el comentario de la base de datos y de la lista de comentarios del videojuego.
 
-***
-
-
-# Modificados
-
 ## Buscar y jugar videojuegos (Todos)
 
 1. El usuario filtra por nombre el videojuego que quiere jugar.
@@ -110,11 +112,6 @@
 6. El sistema recibe la solicitud y verifica si el usuario ya tiene una solicitud en curso.
 7. Si el usuario ya tiene una solicitud en curso, el sistema presenta al usuario un mensaje describiendo lo sucedido.
 8. Si el usuario no tiene una solicitud en curso, el sistema registra una nueva solicitud para convertirse en desarrollador y presenta al usuario un mensaje de que su acción fue exitosa. _A su vez, notifica a los administradores a través de correo mencionándoles sobre la nueva solicitud. _
-
-***
-
-
-# Sin cambios
 
 ## Ver solicitudes de usuarios para convertirse en desarrolladores (Administrador)
 
