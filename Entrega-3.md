@@ -1,5 +1,6 @@
 # Casos de uso
-Grafico ...
+![casos de uso drawio](https://github.com/UNQueam/unqueam-documentation/assets/71046657/31bc3615-b495-46e2-b6d1-5f833bc42d0d)
+
 
 # Nuevos
 
