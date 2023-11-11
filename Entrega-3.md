@@ -12,73 +12,80 @@
 
 1. El usuario ingresa a la página de detalles de un videojuego
 2. El sistema renderiza los detalles y ofrece un boton para 'Agregar videojuego a favoritos'
-3. El usuario presiona sobre el boton
+3. El usuario presiona el boton
 4. El sistema vincula el videojuego como favorito al usuario
 
 #### Remover Juego de Favoritos
 
 1. El usuario ingresa a la página de detalles de un videojuego
 2. El sistema renderiza los detalles y ofrece un boton para 'Eliminar videojuego de favoritos'
-3. El usuario presiona sobre el boton
+3. El usuario presiona el boton
 4. El sistema desvincula el videojuego de los favoritos del usuario
 
 ## Listar Juegos Favoritos (Todos)
 
-1. El usuario accede a la sección 'Juegos favoritos'
-2. El sistema renderiza los juegos que el usuario tiene agregados como favoritos
+1. El usuario inicia sesión en el sistema.
+2. El usuario accede a la sección 'Juegos favoritos'
+3. El sistema renderiza los juegos que el usuario tiene agregados como favoritos
 
 
 ## Acceder a un videojuego por su alias (Todos)
 
-1. El usuario indica en el navegador web el enlace a un juego por el alias del mismo
-2. El sistema busca e identifica que el alias está vinculado a un juego y renderiza en pantalla sus detalles
+1. El usuario ingresa en la url el alias de un juego
+2. El sistema recibe la solicitud y busca el juego vinculado a ese alias
+    - En caso de que el juego exista:
+     - El sistema redirecciona al usuario a la pagina de detalles del juego
+    - En caso de que el juego no exista:
+     - El sistema redirecciona al usuario a la pagina de 'No encontrado'
 
 ## ABM Banners (Admin)
 
-1. El usuario administrador inicia sesión en el sistema y se dirije a la sección 'Banners'
+1. El usuario administrador inicia sesión en el sistema y se dirige a la sección 'Banners'
 2. El sistema presenta los banners publicados
 
 #### Crear
 
-1. El administrador presiona sobre el boton 'Publicar'
+1. El administrador presiona el boton 'Publicar'
 2. El sistema presenta una vista de formulario que permite ingresar datos como el titulo, alias de enlace, contenido e imagen.
-3. El administrador carga el formulario con la informacion correspondiente y envia el formulario
-4. El sistema recibe la solicitud y almacena el formulario creado
+3. El administrador carga el formulario con la informacion correspondiente y lo envia
+4. El sistema recibe la solicitud y almacena el banner creado
 
 #### Eliminar
 
 1. El sistema muestra un boton de 'Eliminar' sobre cada banner
-2. El administrador presiona el boton sobre el banner que desea eliminar
+2. El administrador presiona el boton del banner que desea eliminar
 3. El sistema presenta un pop-up de confirmación o rechazo para la eliminación
-4. El administrador confirma la acción
-5. El sistema elimina el formulario que se encontraba publicado
+    - En caso de que el usuario cancele la accion:
+     - No se produce ningun efecto
+    - En caso de que el usuario acepte:
+     - El sistema elimina el banner que se encontraba publicado
 
 #### Modificar
 
 1. El sistema muestra un boton de 'Editar' sobre cada banner
-2. El administrador presiona el boton sobre el banner que desea realizar la edición
+2. El administrador presiona el boton del banner que desea realizar la edición
 3. El sistema presenta la vista de formulario pero con los datos del banner a editar
 4. El administrador realiza los cambios que desea y envia el formulario
-5. El sistema registra la edición y el formulario queda disponible para su visualización
+5. El sistema registra la edición del banner
 
 ## Ocultar y exponer banners publicados (Admin)
 
-1. El usuario administrador inicia sesión en el sistema y se dirije a la sección 'Banners'
-2. El sistema presenta los banners publicados y muestra un switch para ocultar o exponer sobre cada banner
+1. El usuario administrador inicia sesión en el sistema y se dirige a la sección 'Banners'
+2. El sistema presenta los banners publicados y expone una forma de ocultar o mostrar cada banner
 
 #### Ocultar
 
-1. El administrador presiona el switch sobre el banner expuesto que desea ocultar
+1. El administrador decide ocultar un banner
 2. El sistema recibe la solicitud y oculta el banner haciendo que no sea visible para los usuarios
 
 #### Exponer
 
-1. El administrador presiona el switch sobre el banner oculto que desea exponer
+1. El administrador decide exponer un banner 
 2. El sistema recibe la solicitud y expone el banner haciendo que sea visible para los usuarios
 
 ## Visualizar banner publicado (Todos)
 
-1. Al ingresar al home de la plataforma, el sistema muestra un slider con los distintos banners creados
+1. Al ingresar al home de la plataforma, el sistema muestra una seccion con los distintos banners expuestos
 2. El usuario presiona sobre el banner que desea visualizar
 3. El sistema recibe la solicitud y lo redirecciona hacia la pagina del banner, mostrandole el contenido e imagén del mismo
 
